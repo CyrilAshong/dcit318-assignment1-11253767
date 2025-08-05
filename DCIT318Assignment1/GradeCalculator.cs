@@ -53,9 +53,5 @@ class GradeCalculator
                 Console.WriteLine("Error: Please enter a valid numerical grade or 'exit' to quit.");
             }
         }
-
-        // Keep console window open
-        Console.WriteLine("\nPress any key to exit...");
-        Console.ReadKey();
     }
 }
