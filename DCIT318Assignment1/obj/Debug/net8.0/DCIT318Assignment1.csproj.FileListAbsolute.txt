@@ -1,0 +1,14 @@
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\bin\Debug\net8.0\DCIT318Assignment1.exe
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\bin\Debug\net8.0\DCIT318Assignment1.deps.json
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\bin\Debug\net8.0\DCIT318Assignment1.runtimeconfig.json
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\bin\Debug\net8.0\DCIT318Assignment1.dll
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\bin\Debug\net8.0\DCIT318Assignment1.pdb
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.AssemblyInfoInputs.cache
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.AssemblyInfo.cs
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.csproj.CoreCompileInputs.cache
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.dll
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\refint\DCIT318Assignment1.dll
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.pdb
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\DCIT318Assignment1.genruntimeconfig.cache
+C:\Users\LINCOLN\OneDrive - University of Ghana\Desktop\DCIT318Assignment1\DCIT318Assignment1\obj\Debug\net8.0\ref\DCIT318Assignment1.dll
