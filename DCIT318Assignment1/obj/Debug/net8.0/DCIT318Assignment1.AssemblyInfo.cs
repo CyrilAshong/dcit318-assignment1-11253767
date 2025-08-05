@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DCIT318Assignment1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4f21237cbafef68277e8cb237943cb9e070961e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98d4b516b2fef0856bef7cbfec8cd75d6b1d5881")]
 [assembly: System.Reflection.AssemblyProductAttribute("DCIT318Assignment1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DCIT318Assignment1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
