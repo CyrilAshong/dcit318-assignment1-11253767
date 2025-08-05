@@ -11,8 +11,14 @@ class TriangleTypeIdentifier
         while (true)
         {
             Console.Write("\nEnter the length of side 1 (or 'exit' to quit): ");
-            string input1 = Console.ReadLine();
+            string? input1 = Console.ReadLine();
 
+            // Check for null input and exit condition
+            if (input1 is null)
+            {
+                Console.WriteLine("Error: Invalid input. Please try again.");
+                continue;
+            }
             if (input1.ToLower() == "exit")
             {
                 Console.WriteLine("Exiting program...");
@@ -20,8 +26,13 @@ class TriangleTypeIdentifier
             }
 
             Console.Write("Enter the length of side 2: ");
-            string input2 = Console.ReadLine();
+            string? input2 = Console.ReadLine();
 
+            if (input2 is null)
+            {
+                Console.WriteLine("Error: Invalid input. Please try again.");
+                continue;
+            }
             if (input2.ToLower() == "exit")
             {
                 Console.WriteLine("Exiting program...");
@@ -29,8 +40,13 @@ class TriangleTypeIdentifier
             }
 
             Console.Write("Enter the length of side 3: ");
-            string input3 = Console.ReadLine();
+            string? input3 = Console.ReadLine();
 
+            if (input3 is null)
+            {
+                Console.WriteLine("Error: Invalid input. Please try again.");
+                continue;
+            }
             if (input3.ToLower() == "exit")
             {
                 Console.WriteLine("Exiting program...");
@@ -66,5 +82,8 @@ class TriangleTypeIdentifier
                 Console.WriteLine("Error: Please enter valid numerical side lengths or 'exit' to quit.");
             }
         }
+
+        Console.WriteLine("\nPress any key to exit...");
+        Console.ReadKey();
     }
 }
